@@ -11,7 +11,7 @@ _At the time of writing only the **Time** function has been updated to this stan
 ## Example Code
 
 The following code can be used as a template:
-
+```js
     foo:function(stdin){
         /*description of function
           may use multiple lines
