@@ -56,7 +56,7 @@ The following code can be used as a template:
             break;
           case 'helpdir': //required option
             //oneliner help statement
-            stdout = "<strong>time</strong>: Displays the current time.";
+            stdout = "<strong>foo</strong>: Blah blah blah.";
             return (stdout);
             break;
           default:
