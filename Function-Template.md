@@ -1,6 +1,10 @@
 # Introduction
 The following is a standard template for building new functions in jquery-cli. 
 This may keep evolving but I think it's close to static.
+
+## Possible changes list:
+* add split(' ') to stdin to break the input into [cmd][string] parts at the top of the function. - probably make this a sub function in the code
+*  
  
 _At the time of writing only the **Time** function has been updated to this standard._
 
