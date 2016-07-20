@@ -29,15 +29,15 @@ sources of insperation:
 2. https://genesismud.org/pages/guide2
 3. https://dwwiki.mooo.com/wiki/Commands
 
-* attack <object>
-* collect <object>
-* drop <object>
-* equip <object>
-* give <object>
-* go <direction: north, south, east, west>
-* look <object / map>
-* open <object>
-* say <something>
+* attack [object]
+* collect [object]
+* drop [object]
+* equip [object]
+* give [object]
+* go [direction: north, south, east, west]
+* look [object / map]
+* open [object]
+* say [something]
 
 ## The Quests
 You first quest, as all good travelers know, is to the Pub! (Order 6 pints before the world ends!)
