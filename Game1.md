@@ -8,7 +8,7 @@ This added the games functions to the standard command line. You could type `hel
 At this point you need to start a new game. This is not coded yet but I've been creatively thinking `start game1` might be a good command. 
 
 ## Game concepts
-_non of this is coded just throwing out ideas_
+_none of this is coded just throwing out ideas_
 
 ### The Map
 The Map is represented by a x,y(,z?) co-ordinate system. 
