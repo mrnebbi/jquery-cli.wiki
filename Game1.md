@@ -22,7 +22,22 @@ _details to follow_
 * Pub
 * Church....
 
-To move around the map use commands: `North`, `South`, `East` and `West`.
+##The Commands
+Vague idea of what the basic command might be:
+sources of insperation:
+1. http://www.livinginternet.com/d/du_cmd.htm
+2. https://genesismud.org/pages/guide2
+3. https://dwwiki.mooo.com/wiki/Commands
+
+* attack <object>
+* collect <object>
+* drop <object>
+* equip <object>
+* give <object>
+* go <direction: north, south, east, west>
+* look <object / map>
+* open <object>
+* say <something>
 
 ## The Quests
 You first quest, as all good travelers know, is to the Pub! (Order 6 pints before the world ends!)
